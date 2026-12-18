@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+venv/
+.env
+*.pyc
+.venv
+dist
+build
+1.png
+123.txt
+bug.txt
+captures_12-09.json
+captures_old.json
+captures.json
+my_photo1.png
+my_photo2.png
